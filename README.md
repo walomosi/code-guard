@@ -1,5 +1,7 @@
 # Code Guard
 
+> **Get the build:** [`CodeGuard-1.0.0.zip`](../../releases/latest) — drop the folder into your skill directory.
+
 **Any AI assistant reads this folder and starts shipping engineering-grade code by default** — no setup, no config, works in Doubao / ChatGPT / Claude / Gemini / Codex / Cursor.
 
 It does two jobs at once:
